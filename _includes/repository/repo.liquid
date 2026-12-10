@@ -18,8 +18,8 @@
   {% assign max_lines = 2 %}
 {% endif %}
 
-{% if site.github_readme_stats_url %}
-  {% assign stats_url = site.github_readme_stats_url %}
+{% if site.external_services.github_readme_stats_url %}
+  {% assign stats_url = site.external_services.github_readme_stats_url %}
 {% else %}
   {% assign stats_url = 'https://github-readme-stats.vercel.app' %}
 {% endif %}
