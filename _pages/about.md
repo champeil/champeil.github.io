@@ -26,6 +26,13 @@ latest_posts:
 
 ## 我的项目
 
+<style>
+  .repo-img-light { display: block; }
+  .repo-img-dark { display: none; }
+  html[data-theme="dark"] .repo-img-light { display: none; }
+  html[data-theme="dark"] .repo-img-dark { display: block; }
+</style>
+
 <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
   {% include repository/repo.liquid repository='champeil/deep_search_agent' %}
   {% include repository/repo.liquid repository='champeil/nextflow_pipeline' %}
