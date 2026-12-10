@@ -4,7 +4,7 @@ title: 首页
 permalink: /
 subtitle: 生物信息 · 肿瘤基因组 · 单细胞与空间组学
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # 首页只展示我自己的发表文章（下方 bibliography），分享的文献在 /publications/
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -20,7 +20,30 @@ latest_posts:
 
 **研究方向**：生物信息学、肿瘤学、肿瘤基因组学、单细胞测序、空间组学、影像组学、医学影像与 AI。
 
-**这个小站里有什么**：
+## 发表文章
+
+{% bibliography --file my_papers %}
+
+## 我的项目
+
+<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+  {% include repository/repo.liquid repository='champeil/deep_search_agent' %}
+  {% include repository/repo.liquid repository='champeil/nextflow_pipeline' %}
+</div>
+
+## make.fun 项目
+
+<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+  {% include repository/repo.liquid repository='champeil/gta6' %}
+  {% include repository/repo.liquid repository='champeil/tiny-chess-4kb' %}
+  {% include repository/repo.liquid repository='champeil/token-radar-01' %}
+  {% include repository/repo.liquid repository='champeil/tiny-stack-vm' %}
+  {% include repository/repo.liquid repository='champeil/tiny-checkers-4kb' %}
+</div>
+
+更多见 [make.fun/u/silver-panda-53](https://make.fun/u/silver-panda-53)。
+
+## 这个小站里有什么
 
 - 📝 **文章** — 技术笔记、分析流程与踩坑记录
 - 📚 **文献分享** — 读过的论文解读，支持关键词检索
