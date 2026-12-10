@@ -1,0 +1,40 @@
+{% comment %}
+  本地覆盖主题的 repository/repo.liquid。
+  原因：主题原版 URL 带 locale=zh 参数，github-stats-extended 服务遇到该参数返回
+  "Something went wrong" 报错图，7 张项目卡片全坏。去掉 locale 后服务正常出图。
+  保留主题其余行为（亮/暗双图、show_owner、描述行数），服务地址沿用
+  _config.yml 的 github_readme_stats_url。
+{% endcomment %}
+{% assign repo_url = include.repository | split: '/' %}
+{% if site.data.repositories.github_users contains repo_url.first %}
+  {% assign show_owner = false %}
+{% else %}
+  {% assign show_owner = true %}
+{% endif %}
+
+{% if site.data.repositories.repo_description_lines_max %}
+  {% assign max_lines = site.data.repositories.repo_description_lines_max %}
+{% else %}
+  {% assign max_lines = 2 %}
+{% endif %}
+
+{% if site.github_readme_stats_url %}
+  {% assign stats_url = site.github_readme_stats_url %}
+{% else %}
+  {% assign stats_url = 'https://github-readme-stats.vercel.app' %}
+{% endif %}
+
+<div class="repo p-2 text-center">
+  <a href="https://github.com/{{ include.repository }}">
+    <img
+      class="repo-img-light w-100"
+      alt="{{ include.repository }}"
+      src="{{ stats_url }}/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_light }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}"
+    >
+    <img
+      class="repo-img-dark w-100"
+      alt="{{ include.repository }}"
+      src="{{ stats_url }}/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_dark }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}"
+    >
+  </a>
+</div>
