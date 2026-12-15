@@ -47,6 +47,12 @@ latest_posts:
   {% include repository/repo.liquid repository='champeil/tiny-stack-vm' %}
   {% include repository/repo.liquid repository='champeil/tiny-checkers-4kb' %}
   {% include repository/repo.liquid repository='champeil/knapsack-blitz-v4' %}
+  {% include repository/repo.liquid repository='champeil/sudoku-blitz' %}
+  {% include repository/repo.liquid repository='champeil/n-queens-blitz' %}
+  {% include repository/repo.liquid repository='champeil/15-puzzle' %}
+  {% include repository/repo.liquid repository='champeil/sokoban-blitz' %}
+  {% include repository/repo.liquid repository='champeil/kakuro-blitz' %}
+  {% include repository/repo.liquid repository='champeil/knapsack-64' %}
 </div>
 
 更多见 [make.fun/u/silver-panda-53](https://make.fun/u/silver-panda-53)。
