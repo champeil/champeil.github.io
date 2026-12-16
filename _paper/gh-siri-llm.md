@@ -24,4 +24,4 @@ siri-llm（Siri 大模型）是面向国行 iPhone 的开源规则/脚本：通�
 
 ![siri-llm](/images/paper/gh-siri-llm.webp)
 
-> 首发于小红书（2026-12-16）
+> 首发于小红书（2026-12-16）· [查看原文](https://www.xiaohongshu.com/explore/6b22493000000000130068b3)

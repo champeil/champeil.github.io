@@ -20,4 +20,4 @@ freefall 是开源的 macOS 语音与屏幕助手，定位 OpenAI Skydive 的免
 
 ![freefall](/images/paper/gh-freefall.webp)
 
-> 首发于小红书（2026-12-16）
+> 首发于小红书（2026-12-16）· [查看原文](https://www.xiaohongshu.com/explore/6b224a2c0000000013006ecb)
