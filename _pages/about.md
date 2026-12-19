@@ -53,6 +53,12 @@ latest_posts:
   {% include repository/repo.liquid repository='champeil/sokoban-blitz' %}
   {% include repository/repo.liquid repository='champeil/kakuro-blitz' %}
   {% include repository/repo.liquid repository='champeil/knapsack-64' %}
+  {% include repository/repo.liquid repository='champeil/skyscrapers-blitz' %}
+  {% include repository/repo.liquid repository='champeil/max-flow-blitz' %}
+  {% include repository/repo.liquid repository='champeil/maze-64' %}
+  {% include repository/repo.liquid repository='champeil/subset-sum-blitz' %}
+  {% include repository/repo.liquid repository='champeil/cube-2x2' %}
+  {% include repository/repo.liquid repository='champeil/lights-out-blitz' %}
 </div>
 
 更多见 [make.fun/u/silver-panda-53](https://make.fun/u/silver-panda-53)。
