@@ -21,4 +21,4 @@ MobiInfer-Android 是上海交通大学 IPADS 实验室 SAI 团队开源的端�
 
 ![MobiInfer](/images/paper/gh-mobiinfer.webp)
 
-> 首发于小红书（2026-12-21）
+> 首发于小红书（2026-12-21）· [查看原文](https://www.xiaohongshu.com/explore/6b28c423000000002503a41b?xsec_token=YB8i-TerPAL1y4qMj97-dbnVb62tpCW-xEr48ES8ZTtUM=&xsec_source=pc_creatormng)
