@@ -22,4 +22,4 @@ NOCA（NVIDIA Open Computer Agent）是 NVIDIA 开源的实验性研究工具包
 
 ![NOCA](/images/paper/gh-noca.webp)
 
-> 首发于小红书（2026-12-21）
+> 首发于小红书（2026-12-21）· [查看原文](https://www.xiaohongshu.com/explore/6b288c2f000000001201ecbd?xsec_token=YB8i-TerPAL1y4qMj97-dbnY04lkfQBpbhKZ9FqHt8fqY%3D&xsec_source=pc_creatormng)
