@@ -36,6 +36,7 @@ latest_posts:
 <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
   {% include repository/repo.liquid repository='champeil/deep_search_agent' %}
   {% include repository/repo.liquid repository='champeil/nextflow_pipeline' %}
+  {% include repository/repo.liquid repository='champeil/megaseek' %}
 </div>
 
 ## make.fun 项目
