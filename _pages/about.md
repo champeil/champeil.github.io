@@ -37,6 +37,7 @@ latest_posts:
   {% include repository/repo.liquid repository='champeil/deep_search_agent' %}
   {% include repository/repo.liquid repository='champeil/nextflow_pipeline' %}
   {% include repository/repo.liquid repository='champeil/megaseek' %}
+  {% include repository/repo.liquid repository='champeil/hollow' %}
 </div>
 
 ## make.fun 项目
