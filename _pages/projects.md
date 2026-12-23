@@ -37,7 +37,8 @@ nav_order: 4
 
 <script id="section-data" type="application/json">
 [
-{% assign items = site.paper | where: 'cate1', 'GitHub项目' | sort: 'title' %}
+{% assign paper_items = site.paper | where: 'cate1', 'GitHub项目' %}
+{% assign items = paper_items | concat: site.projects | sort: 'title' %}
 {% for item in items %}
 {"title":{{ item.title | jsonify }},"url":{% if item.type == 'link' %}{{ item.link | jsonify }}{% else %}{{ item.url | prepend: site.url | jsonify }}{% endif %},"external":{% if item.type == 'link' %}true{% else %}false{% endif %},"date":"","desc":{{ item.description | default: '' | jsonify }},"keywords":{{ item.keywords | default: '' | jsonify }},"meta":{{ item.cate2 | default: '' | jsonify }}}{% unless forloop.last %},{% endunless %}
 {% endfor %}
