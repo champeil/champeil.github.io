@@ -32,5 +32,7 @@
 @use "teachings";
 @use "typograms";
 
-/* Bento skin (local): site-wide Apple-bento restyle, loaded last to win cascade */
+/* Bento skin (local): site-wide Apple-bento restyle, loaded last to win cascade.
+   NOTE: _sass/** alone does not trigger deploy (workflow paths filter);
+   touch this file to rebuild after _sass-only edits. */
 @use "bento";
