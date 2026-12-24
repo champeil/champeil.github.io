@@ -130,9 +130,9 @@ ol.bibliography .abbr {
   padding: 2px 0 0;
 }
 
-ol.bibliography abbr.badge {
+ol.bibliography .abbr abbr.badge {
   display: inline-block;
-  width: auto !important;
+  width: fit-content !important;
   white-space: normal;
   text-align: left;
   line-height: 1.35;
@@ -433,9 +433,25 @@ html[data-theme="dark"] .tile-dark {
   border-color: rgba(255, 255, 255, 0.1);
 }
 
+/* Theme sets span{color:var(--global-text-color)} directly, which beats
+   inheritance from the tile link — color stat text explicitly. */
+.tile-gradient .stat-num,
+.tile-gradient .stat-label,
+.tile-gradient .stat-label small,
+.tile-dark .stat-num,
+.tile-dark .stat-label,
+.tile-dark .stat-label small {
+  color: #fff;
+}
+
 /* Latest-paper tile */
 .tile-wide {
   grid-column: span 2;
+}
+
+/* Force a fresh grid row (bottom tiles after the 18 repo tiles) */
+.tile-row-start {
+  grid-column: 1 / span 2;
 }
 
 .tile-latest {

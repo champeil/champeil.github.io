@@ -193,7 +193,7 @@ subtitle: 生物信息 · 肿瘤基因组 · 单细胞与空间组学
     <span class="repo-meta"><span><span class="lang-dot" style="background:#3572a5"></span>Python</span></span>
   </a>
 
-  <section class="tile tile-wide">
+  <section class="tile tile-row-start">
     <div class="tile-head">
       <h3>最新帖子</h3>
       <a href="/posts/">全部 ↗</a>
