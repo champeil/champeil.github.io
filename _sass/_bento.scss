@@ -134,7 +134,7 @@ ol.bibliography .abbr abbr.badge {
   display: inline-block;
   width: fit-content !important;
   white-space: normal;
-  text-align: left;
+  text-align: center;
   line-height: 1.35;
   background-color: rgba(79, 70, 229, 0.09);
   color: var(--global-theme-color);
@@ -206,6 +206,15 @@ ol.bibliography .links .btn {
 ol.bibliography .links .btn:hover {
   color: var(--global-theme-color);
   border-color: var(--global-theme-color);
+}
+
+/* Tailwind's layered .w-100{width:100%!important} beats unlayered
+   !important (layered important priority is reversed). Join the same
+   layer so specificity decides and the badge hugs its text. */
+@layer utilities {
+  ol.bibliography .abbr abbr.badge {
+    width: fit-content !important;
+  }
 }
 
 /* ---------- Bento grid (homepage) ---------- */
