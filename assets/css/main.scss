@@ -36,3 +36,5 @@
    NOTE: _sass/** alone does not trigger deploy (workflow paths filter);
    touch this file to rebuild after _sass-only edits. */
 @use "bento";
+
+/* rev: bibliography overflow fix */

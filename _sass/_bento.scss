@@ -151,6 +151,7 @@ html[data-theme="dark"] ol.bibliography abbr.badge {
 
 ol.bibliography .col-sm-8 {
   flex: 1 1 auto;
+  min-width: 0;
   max-width: none;
   padding: 0;
 }
@@ -167,6 +168,7 @@ ol.bibliography .author {
   color: var(--global-text-color-light);
   margin-top: 3px;
   line-height: 1.55;
+  overflow-wrap: break-word;
 }
 
 ol.bibliography .author em {
@@ -183,7 +185,6 @@ ol.bibliography .periodical {
 ol.bibliography .more-authors {
   color: var(--global-theme-color);
   cursor: pointer;
-  white-space: nowrap;
 }
 
 ol.bibliography .links {
