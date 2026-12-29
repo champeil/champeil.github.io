@@ -766,19 +766,9 @@ html[data-theme="dark"] .repo-tile:hover {
   }
 }
 
-/* ---------- Collapsible sections ---------- */
+/* ---------- Collapsible sections (show latest few, expand for all) ---------- */
 .fold {
   grid-column: 1 / -1;
-}
-
-.fold-summary {
-  cursor: pointer;
-  list-style: none;
-  user-select: none;
-}
-
-.fold-summary::-webkit-details-marker {
-  display: none;
 }
 
 .fold-count {
@@ -798,24 +788,6 @@ html[data-theme="dark"] .fold-count {
   background-color: rgba(129, 140, 248, 0.16);
 }
 
-.fold-meta {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.fold-chevron {
-  display: inline-block;
-  font-size: 20px;
-  line-height: 1;
-  color: var(--global-text-color-light);
-  transition: transform 0.25s ease;
-}
-
-.fold[open] .fold-chevron {
-  transform: rotate(90deg);
-}
-
 .fold-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -827,20 +799,53 @@ html[data-theme="dark"] .fold-count {
   margin-top: 14px;
 }
 
-.fold[open] .fold-grid,
-.fold[open] .tile-papers {
-  animation: fold-in 0.25s ease;
+/* Collapsed state: only the latest few stay visible */
+.fold-grid[data-limit="2"]:not(.expanded) > *:nth-child(n + 3),
+.fold-grid[data-limit="4"]:not(.expanded) > *:nth-child(n + 5) {
+  display: none;
 }
 
-@keyframes fold-in {
-  from {
-    opacity: 0;
-    transform: translateY(-4px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
+.tile-papers:not(.expanded) h2.bibliography:nth-of-type(n + 2),
+.tile-papers:not(.expanded) ol.bibliography:nth-of-type(n + 2) {
+  display: none;
+}
+
+.fold-toggle-btn {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--global-text-color-light);
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 16px;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.fold-toggle-btn:hover {
+  color: var(--global-theme-color);
+  border-color: rgba(79, 70, 229, 0.35);
+}
+
+html[data-theme="dark"] .fold-toggle-btn:hover {
+  border-color: rgba(129, 140, 248, 0.45);
+}
+
+.fold-toggle-btn .fold-chevron {
+  display: inline-block;
+  font-size: 16px;
+  line-height: 1;
+  vertical-align: -2px;
+  transition: transform 0.25s ease;
+}
+
+.fold-toggle-btn[aria-expanded="true"] .fold-chevron {
+  transform: rotate(90deg);
 }
 
 /* ---------- Project issues ---------- */

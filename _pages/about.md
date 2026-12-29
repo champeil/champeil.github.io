@@ -42,22 +42,23 @@ subtitle: 生物信息 · 肿瘤基因组 · 单细胞与空间组学
     <span class="latest-authors">Yaxin Zhang, Feng Shu, <em>Jianpei Lao</em>, et al.</span>
   </a>
 
-  <details class="fold" id="papers" open>
-    <summary class="section-label fold-summary">
+  <div class="fold" id="papers">
+    <div class="section-label">
       <h2>发表文章 <span class="fold-count">6</span></h2>
-      <span class="fold-meta"><a href="https://orcid.org/0009-0006-7784-9012" onclick="event.stopPropagation()">ORCID ↗</a><span class="fold-chevron">›</span></span>
-    </summary>
+      <a href="https://orcid.org/0009-0006-7784-9012">ORCID ↗</a>
+    </div>
     <section class="tile tile-papers">
       {% bibliography --file my_papers %}
     </section>
-  </details>
+    <button class="fold-toggle-btn" data-fold-btn data-expand="展开全部 6 篇" data-collapse="收起，只看最新 2 篇" aria-expanded="false">展开全部 6 篇 <span class="fold-chevron">›</span></button>
+  </div>
 
-  <details class="fold" open>
-    <summary class="section-label fold-summary">
+  <div class="fold">
+    <div class="section-label">
       <h2>我的项目 <span class="fold-count">4</span></h2>
-      <span class="fold-meta"><a href="https://github.com/champeil" onclick="event.stopPropagation()">GitHub ↗</a><span class="fold-chevron">›</span></span>
-    </summary>
-    <div class="fold-grid">
+      <a href="https://github.com/champeil">GitHub ↗</a>
+    </div>
+    <div class="fold-grid" data-limit="2">
 
   <a class="tile repo-tile" href="https://github.com/champeil/deep_search_agent">
     <span class="repo-name">deep_search_agent</span>
@@ -84,14 +85,15 @@ subtitle: 生物信息 · 肿瘤基因组 · 单细胞与空间组学
   </a>
 
     </div>
-  </details>
+    <button class="fold-toggle-btn" data-fold-btn data-expand="展开全部 4 个项目" data-collapse="收起" aria-expanded="false">展开全部 4 个项目 <span class="fold-chevron">›</span></button>
+  </div>
 
-  <details class="fold">
-    <summary class="section-label fold-summary">
+  <div class="fold">
+    <div class="section-label">
       <h2>make.fun 项目 <span class="fold-count">18</span></h2>
-      <span class="fold-meta"><a href="https://make.fun/u/silver-panda-53" onclick="event.stopPropagation()">make.fun 主页 ↗</a><span class="fold-chevron">›</span></span>
-    </summary>
-    <div class="fold-grid">
+      <a href="https://make.fun/u/silver-panda-53">make.fun 主页 ↗</a>
+    </div>
+    <div class="fold-grid" data-limit="4">
 
   <a class="tile repo-tile" href="https://github.com/champeil/gta6">
     <span class="repo-name">gta6</span>
@@ -202,7 +204,8 @@ subtitle: 生物信息 · 肿瘤基因组 · 单细胞与空间组学
   </a>
 
     </div>
-  </details>
+    <button class="fold-toggle-btn" data-fold-btn data-expand="展开全部 18 个项目" data-collapse="收起，只看前 4 个" aria-expanded="false">展开全部 18 个项目 <span class="fold-chevron">›</span></button>
+  </div>
 
   <section class="tile tile-row-start">
     <div class="tile-head">
@@ -278,6 +281,15 @@ subtitle: 生物信息 · 肿瘤基因组 · 单细胞与空间组学
 
 <script>
 (function () {
+  document.querySelectorAll('[data-fold-btn]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var fold = btn.closest('.fold');
+      var box = fold.querySelector('.fold-grid, .tile-papers');
+      var expanded = box.classList.toggle('expanded');
+      btn.setAttribute('aria-expanded', expanded);
+      btn.innerHTML = (expanded ? btn.getAttribute('data-collapse') : btn.getAttribute('data-expand')) + ' <span class="fold-chevron">›</span>';
+    });
+  });
   var cards = document.querySelectorAll('.issue-card[data-repo]');
   cards.forEach(function (card) {
     var repo = card.getAttribute('data-repo');
