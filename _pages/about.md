@@ -42,19 +42,22 @@ subtitle: 生物信息 · 肿瘤基因组 · 单细胞与空间组学
     <span class="latest-authors">Yaxin Zhang, Feng Shu, <em>Jianpei Lao</em>, et al.</span>
   </a>
 
-  <div class="section-label" id="papers">
-    <h2>发表文章</h2>
-    <a href="https://orcid.org/0009-0006-7784-9012">ORCID ↗</a>
-  </div>
+  <details class="fold" id="papers" open>
+    <summary class="section-label fold-summary">
+      <h2>发表文章 <span class="fold-count">6</span></h2>
+      <span class="fold-meta"><a href="https://orcid.org/0009-0006-7784-9012" onclick="event.stopPropagation()">ORCID ↗</a><span class="fold-chevron">›</span></span>
+    </summary>
+    <section class="tile tile-papers">
+      {% bibliography --file my_papers %}
+    </section>
+  </details>
 
-  <section class="tile tile-full tile-papers">
-    {% bibliography --file my_papers %}
-  </section>
-
-  <div class="section-label">
-    <h2>我的项目</h2>
-    <a href="https://github.com/champeil">GitHub ↗</a>
-  </div>
+  <details class="fold" open>
+    <summary class="section-label fold-summary">
+      <h2>我的项目 <span class="fold-count">4</span></h2>
+      <span class="fold-meta"><a href="https://github.com/champeil" onclick="event.stopPropagation()">GitHub ↗</a><span class="fold-chevron">›</span></span>
+    </summary>
+    <div class="fold-grid">
 
   <a class="tile repo-tile" href="https://github.com/champeil/deep_search_agent">
     <span class="repo-name">deep_search_agent</span>
@@ -80,10 +83,15 @@ subtitle: 生物信息 · 肿瘤基因组 · 单细胞与空间组学
     <span class="repo-meta"><span><span class="lang-dot" style="background:#f1e05a"></span>JavaScript</span><span>★ 2</span></span>
   </a>
 
-  <div class="section-label">
-    <h2>make.fun 项目</h2>
-    <a href="https://make.fun/u/silver-panda-53">make.fun 主页 ↗</a>
-  </div>
+    </div>
+  </details>
+
+  <details class="fold">
+    <summary class="section-label fold-summary">
+      <h2>make.fun 项目 <span class="fold-count">18</span></h2>
+      <span class="fold-meta"><a href="https://make.fun/u/silver-panda-53" onclick="event.stopPropagation()">make.fun 主页 ↗</a><span class="fold-chevron">›</span></span>
+    </summary>
+    <div class="fold-grid">
 
   <a class="tile repo-tile" href="https://github.com/champeil/gta6">
     <span class="repo-name">gta6</span>
@@ -193,6 +201,9 @@ subtitle: 生物信息 · 肿瘤基因组 · 单细胞与空间组学
     <span class="repo-meta"><span><span class="lang-dot" style="background:#3572a5"></span>Python</span></span>
   </a>
 
+    </div>
+  </details>
+
   <section class="tile tile-row-start">
     <div class="tile-head">
       <h3>最新帖子</h3>
@@ -233,4 +244,87 @@ subtitle: 生物信息 · 肿瘤基因组 · 单细胞与空间组学
     </a>
     <p class="tile-foot">欢迎交流。</p>
   </section>
+
+  <div class="section-label">
+    <h2>我的项目 · Issues</h2>
+    <span class="issues-note">实时同步 GitHub</span>
+  </div>
+
+  <section class="tile tile-full tile-issues">
+    <div class="issues-grid">
+      <div class="issue-card" data-repo="deep_search_agent">
+        <div class="issue-card-head"><a class="issue-repo" href="https://github.com/champeil/deep_search_agent">deep_search_agent</a><span class="issue-count" data-count>…</span></div>
+        <ul class="issue-list" data-list><li class="issue-empty">加载中…</li></ul>
+        <div class="issue-actions"><a class="issue-btn" href="https://github.com/champeil/deep_search_agent/issues">全部 Issues ↗</a><a class="issue-btn issue-btn-primary" href="https://github.com/champeil/deep_search_agent/issues/new">＋ 新建</a></div>
+      </div>
+      <div class="issue-card" data-repo="nextflow_pipeline">
+        <div class="issue-card-head"><a class="issue-repo" href="https://github.com/champeil/nextflow_pipeline">nextflow_pipeline</a><span class="issue-count" data-count>…</span></div>
+        <ul class="issue-list" data-list><li class="issue-empty">加载中…</li></ul>
+        <div class="issue-actions"><a class="issue-btn" href="https://github.com/champeil/nextflow_pipeline/issues">全部 Issues ↗</a><a class="issue-btn issue-btn-primary" href="https://github.com/champeil/nextflow_pipeline/issues/new">＋ 新建</a></div>
+      </div>
+      <div class="issue-card" data-repo="megaseek">
+        <div class="issue-card-head"><a class="issue-repo" href="https://github.com/champeil/megaseek">megaseek</a><span class="issue-count" data-count>…</span></div>
+        <ul class="issue-list" data-list><li class="issue-empty">加载中…</li></ul>
+        <div class="issue-actions"><a class="issue-btn" href="https://github.com/champeil/megaseek/issues">全部 Issues ↗</a><a class="issue-btn issue-btn-primary" href="https://github.com/champeil/megaseek/issues/new">＋ 新建</a></div>
+      </div>
+      <div class="issue-card" data-repo="hollow">
+        <div class="issue-card-head"><a class="issue-repo" href="https://github.com/champeil/hollow">hollow</a><span class="issue-count" data-count>…</span></div>
+        <ul class="issue-list" data-list><li class="issue-empty">加载中…</li></ul>
+        <div class="issue-actions"><a class="issue-btn" href="https://github.com/champeil/hollow/issues">全部 Issues ↗</a><a class="issue-btn issue-btn-primary" href="https://github.com/champeil/hollow/issues/new">＋ 新建</a></div>
+      </div>
+    </div>
+  </section>
 </div>
+
+<script>
+(function () {
+  var cards = document.querySelectorAll('.issue-card[data-repo]');
+  cards.forEach(function (card) {
+    var repo = card.getAttribute('data-repo');
+    var countEl = card.querySelector('[data-count]');
+    var listEl = card.querySelector('[data-list]');
+    fetch('https://api.github.com/repos/champeil/' + repo + '/issues?state=open&sort=updated&direction=desc&per_page=100')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (items) {
+        var issues = items.filter(function (i) { return !i.pull_request; });
+        countEl.textContent = issues.length >= 100 ? '100+ open' : issues.length + ' open';
+        if (issues.length === 0) countEl.classList.add('is-zero');
+        listEl.innerHTML = '';
+        if (issues.length === 0) {
+          var li = document.createElement('li');
+          li.className = 'issue-empty';
+          li.textContent = '暂无 open issue';
+          listEl.appendChild(li);
+          return;
+        }
+        issues.slice(0, 4).forEach(function (issue) {
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = issue.html_url;
+          a.textContent = '#' + issue.number + ' ' + issue.title;
+          var d = document.createElement('span');
+          d.className = 'issue-date';
+          d.textContent = issue.updated_at.slice(5, 10);
+          li.appendChild(a);
+          li.appendChild(d);
+          listEl.appendChild(li);
+        });
+        if (issues.length > 4) {
+          var more = document.createElement('li');
+          more.className = 'issue-empty';
+          more.textContent = '还有 ' + (issues.length - 4) + ' 个，点下方查看全部';
+          listEl.appendChild(more);
+        }
+      })
+      .catch(function () {
+        countEl.textContent = '–';
+        countEl.classList.add('is-zero');
+        listEl.innerHTML = '';
+        var li = document.createElement('li');
+        li.className = 'issue-empty';
+        li.textContent = '拉取失败（可能触发 GitHub 限流），点下方按钮直达';
+        listEl.appendChild(li);
+      });
+  });
+})();
+</script>

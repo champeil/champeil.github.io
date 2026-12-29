@@ -765,3 +765,239 @@ html[data-theme="dark"] .repo-tile:hover {
     flex-basis: 74px;
   }
 }
+
+/* ---------- Collapsible sections ---------- */
+.fold {
+  grid-column: 1 / -1;
+}
+
+.fold-summary {
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.fold-summary::-webkit-details-marker {
+  display: none;
+}
+
+.fold-count {
+  display: inline-block;
+  vertical-align: 3px;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0;
+  color: var(--global-theme-color);
+  background-color: rgba(79, 70, 229, 0.09);
+  border-radius: 999px;
+  padding: 2px 9px;
+  margin-left: 6px;
+}
+
+html[data-theme="dark"] .fold-count {
+  background-color: rgba(129, 140, 248, 0.16);
+}
+
+.fold-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fold-chevron {
+  display: inline-block;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--global-text-color-light);
+  transition: transform 0.25s ease;
+}
+
+.fold[open] .fold-chevron {
+  transform: rotate(90deg);
+}
+
+.fold-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.fold .tile-papers {
+  margin-top: 14px;
+}
+
+.fold[open] .fold-grid,
+.fold[open] .tile-papers {
+  animation: fold-in 0.25s ease;
+}
+
+@keyframes fold-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Project issues ---------- */
+.issues-note {
+  font-size: 13px;
+  color: var(--global-text-color-light);
+}
+
+.tile-issues {
+  padding: 18px;
+}
+
+.issues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+  gap: 14px;
+}
+
+.issue-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--global-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.issue-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.issue-repo {
+  font-size: 14.5px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  color: var(--global-text-color);
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.issue-repo:hover {
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
+
+.issue-count {
+  flex: 0 0 auto;
+  font-size: 11.5px;
+  font-weight: 650;
+  color: var(--global-theme-color);
+  background-color: rgba(79, 70, 229, 0.1);
+  border-radius: 999px;
+  padding: 2px 9px;
+}
+
+html[data-theme="dark"] .issue-count {
+  background-color: rgba(129, 140, 248, 0.16);
+}
+
+.issue-count.is-zero {
+  color: var(--global-text-color-light);
+  background-color: rgba(128, 128, 140, 0.12);
+}
+
+.issue-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  flex: 1;
+}
+
+.issue-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.issue-list li:last-child {
+  border-bottom: none;
+}
+
+.issue-list a {
+  font-size: 13.5px;
+  font-weight: 550;
+  line-height: 1.45;
+  color: var(--global-text-color);
+  text-decoration: none;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.issue-list a:hover {
+  color: var(--global-theme-color);
+}
+
+.issue-date {
+  flex: 0 0 auto;
+  font-size: 12px;
+  color: var(--global-text-color-light);
+  font-variant-numeric: tabular-nums;
+}
+
+.issue-empty {
+  font-size: 13px;
+  color: var(--global-text-color-light);
+}
+
+.issue-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.issue-btn {
+  flex: 1;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--global-text-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 999px;
+  padding: 6px 8px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.issue-btn:hover {
+  color: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+  text-decoration: none;
+}
+
+.issue-btn-primary {
+  background-color: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+  color: #fff;
+}
+
+.issue-btn-primary:hover {
+  color: #fff;
+  opacity: 0.88;
+}
+
+@media (max-width: 767px) {
+  .fold-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
